@@ -1,0 +1,84 @@
+/* LAYOUT: seções, grades e trilha (breadcrumb) */
+
+.secao {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.secao > h1 {
+  margin-bottom: 8px;
+}
+
+.secao > h1,
+.secao-titulo h2 {
+  position: relative;
+  padding-left: 14px;
+}
+
+.secao > h1::before,
+.secao-titulo h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  bottom: 0.15em;
+  width: 4px;
+  border-radius: 2px;
+  background: #008cff;
+}
+
+.secao > p {
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.secao > h2 {
+  margin-top: 32px;
+}
+
+.secao-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.link-sublinhado {
+  color: #33a3ff;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.secao-titulo + .grade {
+  margin-top: 0;
+}
+
+.trilha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #bbb;
+  margin-bottom: 12px;
+}
+
+.trilha a {
+  color: #33a3ff;
+}
+
+.trilha a:hover {
+  text-decoration: underline;
+}
+
+.trilha [aria-current="page"] {
+  color: #fff;
+}

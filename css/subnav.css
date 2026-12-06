@@ -1,0 +1,28 @@
+/* SUBMENU DA CATEGORIA MASCULINO */
+
+.subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 4px;
+}
+
+.subnav a {
+  padding: 7px 18px;
+  border: 1px solid #333;
+  border-radius: 24px;
+  font-size: 14px;
+  color: #ddd;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.subnav a:hover {
+  border-color: #008cff;
+  color: #fff;
+}
+
+.subnav a[aria-current="page"] {
+  background: #008cff;
+  border-color: #008cff;
+  color: #fff;
+}

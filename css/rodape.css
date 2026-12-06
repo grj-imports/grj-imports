@@ -1,0 +1,92 @@
+/* RODAPÉ E BOTÃO DO WHATSAPP */
+
+.rodape {
+  background: #111;
+  color: #fff;
+  border-top: 1px solid #008cff;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.rodape-colunas {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 24px;
+  text-align: left;
+}
+
+.rodape-marca p {
+  color: #bbb;
+  margin-top: 8px;
+}
+
+.rodape-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rodape-coluna strong {
+  color: #33a3ff;
+  margin-bottom: 4px;
+}
+
+.rodape-coluna a {
+  color: #ccc;
+}
+
+.rodape-coluna a:hover {
+  color: #fff;
+}
+
+.rodape-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #222;
+  color: #ccc;
+  font-size: 13px;
+  text-align: left;
+}
+
+.pagamentos span {
+  display: inline-block;
+  border: 1px solid #008cff;
+  border-radius: 6px;
+  padding: 2px 10px;
+  margin-left: 6px;
+}
+
+.rodape-direitos {
+  border-top: 1px solid #222;
+  margin-top: 24px;
+  padding-top: 16px;
+  color: #999;
+  font-size: 13px;
+  text-align: center;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 50;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.2s;
+}
+
+.whatsapp:hover {
+  background: #1ebe5b;
+}

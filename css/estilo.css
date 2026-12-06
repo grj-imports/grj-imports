@@ -1,0 +1,17 @@
+/* ============================================================
+   GRJ Imports — folha de estilo principal
+   Cada arquivo abaixo cuida de uma parte do site.
+   A ordem importa: o responsivo precisa ser o último.
+   ============================================================ */
+@import url("base.css");
+@import url("botoes.css");
+@import url("cabecalho.css");
+@import url("layout.css");
+@import url("home.css");
+@import url("produtos.css");
+@import url("subnav.css");
+@import url("filtros.css");
+@import url("sacola.css");
+@import url("rodape.css");
+@import url("toast.css");
+@import url("responsivo.css");

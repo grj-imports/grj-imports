@@ -1,0 +1,271 @@
+/* PÁGINA INICIAL: destaque, marcas, categorias, banner, benefícios e newsletter */
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 -20px;
+  z-index: -1;
+  background: radial-gradient(ellipse at 15% 20%, rgba(0, 140, 255, 0.22), transparent 55%);
+  pointer-events: none;
+}
+
+.etiqueta {
+  display: inline-block;
+  border: 1px solid #008cff;
+  color: #33a3ff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+.hero-texto p {
+  color: #ccc;
+  max-width: 520px;
+}
+
+.hero-infos {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: #bbb;
+  font-size: 13px;
+}
+
+.hero-visual {
+  position: relative;
+  background: #111;
+  box-shadow: 0 0 0 1px #008cff;
+  border-radius: 16px;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+  object-position: center 60%;
+  display: block;
+}
+
+.hero-card {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: rgba(0, 0, 0, 0.82);
+  border: 1px solid #008cff;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.hero-card strong {
+  color: #33a3ff;
+}
+
+.secao-marcas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.marca {
+  padding: 8px 22px;
+  border: 1px solid #333;
+  border-radius: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ddd;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.marca:hover {
+  border-color: #008cff;
+  color: #fff;
+  background: #0a1a2a;
+}
+
+.categoria {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  min-height: 230px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #008cff;
+  background-color: #111;
+  background-size: cover;
+  background-position: center 60%;
+  transition: background-color 0.2s;
+}
+
+.categoria::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.08));
+  transition: background 0.2s;
+}
+
+.categoria:hover::before {
+  background: linear-gradient(to top, rgba(0, 140, 255, 0.9), rgba(0, 0, 0, 0.05));
+}
+
+.categoria strong {
+  font-size: 20px;
+  color: #fff;
+}
+
+.categoria span {
+  color: #e6e6e6;
+  font-size: 13px;
+}
+
+.cat-jogador {
+  background-image: url("img/sarja-city-cinza.webp");
+}
+
+.cat-masculino {
+  background-image: url("img/polo-trico-azul-bebe.webp");
+}
+
+.cat-tenis {
+  background-image: url("img/nike-air-force-1-azul-bebe.webp");
+}
+
+.cat-acessorios {
+  background-image: url("img/bolsa-messenger-tote.webp");
+}
+
+.secao-banner,
+.secao-beneficios,
+.secao-newsletter {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  background: linear-gradient(120deg, #008cff, #0066cc);
+  color: #fff;
+  border-radius: 16px;
+  padding: 36px;
+}
+
+.banner h2 {
+  color: #fff;
+  margin: 8px 0;
+}
+
+.banner-etiqueta {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.banner-texto {
+  max-width: 620px;
+}
+
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.beneficio {
+  background: #111;
+  border: 1px solid #1c1c1c;
+  border-radius: 12px;
+  padding: 20px;
+  transition: border-color 0.2s;
+}
+
+.beneficio:hover {
+  border-color: #008cff;
+}
+
+.beneficio svg {
+  stroke: #008cff;
+  margin-bottom: 8px;
+}
+
+.beneficio h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.beneficio p {
+  color: #bbb;
+  font-size: 13px;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  background: #111;
+  border: 1px solid #008cff;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.newsletter p {
+  color: #ccc;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #000;
+  color: #fff;
+  min-width: 240px;
+  font-size: 15px;
+  font-family: inherit;
+}

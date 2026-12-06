@@ -1,0 +1,53 @@
+/* BOTÕES */
+
+.btn,
+:where(button):not(.menu-toggle):not(.tam):not(.pag):not(.btn-limpar):not(.btn-sem-estilo) {
+  display: inline-block;
+  background: #008cff;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 22px;
+  border: 2px solid #008cff;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  font-family: inherit;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn:hover,
+:where(button):not(.menu-toggle):not(.tam):not(.pag):not(.btn-limpar):not(.btn-sem-estilo):hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.btn-contorno {
+  background: transparent;
+  color: #fff;
+}
+
+.btn-claro {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.btn-claro:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.btn-pequeno {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.botoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conjuntos | GRJ Imports</title>
+  <meta name="description" content="Conjuntos GRJ Imports: looks completos em uma peça só. Parcele em até 6x sem juros e ganhe 5% de desconto no Pix.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%9F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="conjuntos">
+
+  <!-- Barra de aviso -->
+  <div class="aviso">
+    5% de desconto no Pix · Parcele em até 6x sem juros · Frete grátis acima de R$ 299
+  </div>
+
+  <!-- Cabeçalho e menu -->
+  <header class="topo container">
+    <a href="trabalho-final.html" class="logo">GRJ Imports.</a>
+    <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <a href="novidades.html">Novidades</a>
+      <a href="calca.html">Calças</a>
+      <a href="masculino.html" aria-current="true">Camisetas</a>
+      <a href="tenis.html">Tênis</a>
+      <a href="acessorios.html">Acessórios</a>
+      <a href="ofertas.html" class="menu-ofertas">Ofertas</a>
+       <a href="blusa-de-frio.html">Blusas</a>
+    </nav>
+    <div class="icones">
+      <a href="#busca" class="btn-busca" aria-label="Buscar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </a>
+      <a href="#sacola" class="icone-sacola" aria-label="Sacola de compras">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 8h14l-1 12H6L5 8z"></path>
+          <path d="M9 8V6a3 3 0 016 0v2"></path>
+        </svg>
+        <span class="sacola-qtd" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Busca -->
+  <div class="busca container" id="busca" hidden>
+    <form role="search">
+      <label for="campo-busca" class="sr-only">Buscar produtos</label>
+      <input id="campo-busca" type="search" placeholder="Buscar produtos" autocomplete="off">
+      <button type="submit" class="btn btn-pequeno">Buscar</button>
+    </form>
+  </div>
+
+  <main>
+    <section class="secao container">
+      <nav class="trilha" aria-label="Você está em">
+        <a href="trabalho-final.html">Início</a> <span>/</span> <a href="masculino.html">Masculino</a> <span>/</span> <span aria-current="page">Conjuntos</span>
+      </nav>
+      <h1>Conjuntos</h1>
+      <p>Looks completos em uma peça só.</p>
+      <nav class="subnav" aria-label="Categorias masculinas">
+        <a href="masculino.html">Todos</a>
+        <a href="camiseta.html">Camisetas</a>
+        <a href="blusa-de-frio.html">Blusas de frio</a>
+        <a href="conjuntos.html" aria-current="page">Conjuntos</a>
+      </nav>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Conjunto Moletom" data-preco="289.90" data-tam="P M G GG">
+          <div class="produto-foto foto-rosa foto-pendente">
+            <img src="../GRJ IMPORTS/img/syna-world.jpg">
+          </div>
+          <div>
+            <h2>Conjunto Moletom Syna World</h2>
+            <p class="preco">R$ 289,90</p>
+            <p class="parcela">ou 6x de R$ 48,32 sem juros</p>
+            <p class="produto-pix">R$ 275,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">P</button>
+              <button type="button" class="tam" aria-pressed="false">M</button>
+              <button type="button" class="tam" aria-pressed="false">G</button>
+              <button type="button" class="tam" aria-pressed="false">GG</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Conjunto Camisa e Bermuda" data-preco="199.90" data-tam="P M G GG">
+          <div class="produto-foto foto-verde foto-pendente">
+            <img src="../GRJ IMPORTS/img/nike-tech.webp">
+          </div>
+          <div>
+            <h2>Conjunto Moletom Nike Tech</h2>
+            <p class="preco">R$ 199,90</p>
+            <p class="parcela">ou 6x de R$ 33,32 sem juros</p>
+            <p class="produto-pix">R$ 189,91 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">P</button>
+              <button type="button" class="tam" aria-pressed="false">M</button>
+              <button type="button" class="tam" aria-pressed="false">G</button>
+              <button type="button" class="tam" aria-pressed="false">GG</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Conjunto Esportivo" data-preco="249.90" data-tam="P M G GG">
+          <div class="produto-foto foto-azul foto-pendente">
+            <img src="../GRJ IMPORTS/img/dri-fit.jpg">
+          </div>
+          <div>
+            <h2>Conjunto Esportivo Dri-fit Nike</h2>
+            <p class="preco">R$ 249,90</p>
+            <p class="parcela">ou 6x de R$ 41,65 sem juros</p>
+            <p class="produto-pix">R$ 237,41 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">P</button>
+              <button type="button" class="tam" aria-pressed="false">M</button>
+              <button type="button" class="tam" aria-pressed="false">G</button>
+              <button type="button" class="tam" aria-pressed="false">GG</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Conjunto Linho" data-preco="269.90" data-tam="P M G GG">
+          <div class="produto-foto foto-amarelo foto-pendente">
+            <img src="../GRJ IMPORTS/img/armani-exchange.jpg">
+          </div>
+          <div>
+            <h2>Conjunto Moletom Armani Exchange</h2>
+            <p class="preco">R$ 269,90</p>
+            <p class="parcela">ou 6x de R$ 44,98 sem juros</p>
+            <p class="produto-pix">R$ 256,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">P</button>
+              <button type="button" class="tam" aria-pressed="false">M</button>
+              <button type="button" class="tam" aria-pressed="false">G</button>
+              <button type="button" class="tam" aria-pressed="false">GG</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-colunas container">
+      <div class="rodape-marca">
+        <span class="logo logo-claro">GRJ Imports.</span>
+        <p>Moda atual, confortável e acessível para o seu dia a dia.</p>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Loja</strong>
+        <a href="novidades.html">Novidades</a>
+        <a href="calca.html">Calças</a>
+        <a href="masculino.html">Masculino</a>
+        <a href="camiseta.html">Camisetas</a>
+        <a href="blusa-de-frio.html">Blusas de frio</a>
+        <a href="conjuntos.html">Conjuntos</a>
+        <a href="tenis.html">Tênis</a>
+        <a href="acessorios.html">Acessórios</a>
+        <a href="ofertas.html">Ofertas</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Ajuda</strong>
+        <a href="trabalho-final.html#inicio">Sobre a GRJ Imports</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20sobre%20trocas%20e%20devolu%C3%A7%C3%B5es." target="_blank" rel="noopener">Trocas e devoluções</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale conosco</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Siga a gente</strong>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="rodape-info container">
+      <p><strong>Atendimento:</strong> segunda a sexta, 09h às 18h · sábado, 09h às 13h</p>
+      <p class="pagamentos"><strong>Pagamento:</strong> <span>Pix</span> <span>Cartão de crédito</span> <span>Boleto</span></p>
+    </div>
+    <div class="rodape-direitos container">
+      © 2026 GRJ Imports. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." class="whatsapp" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"></path>
+      <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2L9 8.5z" fill="#fff" stroke="none"></path>
+    </svg>
+  </a>
+
+  <!-- Scripts (cada arquivo cuida de uma função) -->
+  <script src="js/utilidades.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/busca.js" defer></script>
+  <script src="js/tamanhos.js" defer></script>
+  <script src="js/sacola.js" defer></script>
+  <script src="js/newsletter.js" defer></script>
+</body>
+</html>

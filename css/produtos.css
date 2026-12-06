@@ -1,0 +1,195 @@
+/* PRODUTOS: cards, fotos, selos e tamanhos */
+
+.produto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  border: 1px solid #008cff;
+  border-radius: 10px;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.produto:hover {
+  transform: translateY(-4px);
+  border-color: #33a3ff;
+  box-shadow: 0 10px 24px rgba(0, 140, 255, 0.2);
+}
+
+.produto h2,
+.produto h3 {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.produto-foto {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.produto-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+  transition: transform 0.35s;
+}
+
+.produto > img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 320px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 8px;
+  display: block;
+}
+
+.produto:hover .produto-foto img {
+  transform: scale(1.05);
+}
+
+.foto-rosa {
+  background: #f4d9d6;
+}
+
+.foto-verde {
+  background: #d8e6d3;
+}
+
+.foto-azul {
+  background: #d3e0ee;
+}
+
+.foto-amarelo {
+  background: #f2e6b8;
+}
+
+.foto-pendente {
+  background: #1a1a1a;
+}
+
+.foto-aviso {
+  color: #888;
+  font-size: 13px;
+}
+
+.selo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #008cff;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.selo-texto {
+  position: static;
+  align-self: flex-start;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.produto-desc {
+  color: #bbb;
+  font-size: 13px;
+}
+
+.produto-preco,
+.preco {
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.produto del {
+  color: #999;
+  margin-right: 6px;
+}
+
+.produto .preco {
+  color: #33a3ff;
+}
+
+.produto-pix {
+  color: #33a3ff;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.parcela {
+  color: #bbb;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.produto > div:not(.produto-foto) {
+  flex: 1;
+}
+
+.produto > .btn {
+  width: 100%;
+}
+
+.tamanhos {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.tamanhos.pedir {
+  outline: 1px solid #008cff;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+button.tam {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 6px 10px;
+  min-width: 40px;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+button.tam:hover {
+  border-color: #008cff;
+}
+
+button.tam[aria-pressed="true"] {
+  background: #008cff;
+  border-color: #008cff;
+}
+
+.produto-foto .foto-hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.produto:hover .produto-foto .foto-hover {
+  opacity: 1;
+}

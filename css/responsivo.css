@@ -1,0 +1,148 @@
+/* RESPONSIVIDADE (carregar por último) */
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 32px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .rodape-colunas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .logo {
+    margin-right: auto;
+  }
+
+  .icones {
+    order: 2;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    order: 3;
+  }
+
+  .menu {
+    display: none;
+    order: 4;
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+  }
+
+  .categoria {
+    min-height: 190px;
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .grade > * {
+    min-width: 0;
+  }
+
+  .produto {
+    padding: 12px;
+    min-width: 0;
+  }
+
+  .produto-foto,
+  .produto > img {
+    max-height: 210px;
+  }
+
+  .produto h2,
+  .produto h3,
+  .produto p {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .produto h2,
+  .produto h3 {
+    font-size: 14px;
+  }
+
+  .produto .preco,
+  .produto-preco {
+    font-size: 16px;
+  }
+
+  button.tam {
+    min-width: 34px;
+    padding: 5px 8px;
+  }
+
+  .barra {
+    align-items: stretch;
+  }
+
+  .barra select {
+    width: 100%;
+  }
+
+  .filtros label,
+  .ordem label {
+    flex: 1 1 130px;
+  }
+
+  .newsletter-form input {
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .banner,
+  .newsletter {
+    padding: 24px;
+  }
+
+  .rodape-colunas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .toast,
+  .menu a,
+  .categoria,
+  .categoria::before,
+  .produto,
+  .produto-foto img,
+  .marca,
+  .beneficio,
+  button.tam,
+  .whatsapp,
+  .btn,
+  :where(button):not(.menu-toggle):not(.tam):not(.pag):not(.btn-limpar):not(.btn-sem-estilo) {
+    transition: none;
+  }
+
+  .produto:hover,
+  .produto:hover .produto-foto img {
+    transform: none;
+  }
+}

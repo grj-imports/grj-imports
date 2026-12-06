@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tênis | GRJ Imports</title>
+  <meta name="description" content="Tênis GRJ Imports: Nike, Puma, Adidas, Lacoste e Jordan. Parcele em até 6x sem juros e ganhe 5% de desconto no Pix.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%9F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="tenis">
+
+  <!-- Barra de aviso -->
+  <div class="aviso">
+    5% de desconto no Pix · Parcele em até 6x sem juros · Frete grátis acima de R$ 299
+  </div>
+
+  <!-- Cabeçalho e menu -->
+  <header class="topo container">
+    <a href="trabalho-final.html" class="logo">GRJ Imports.</a>
+    <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <a href="novidades.html">Novidades</a>
+      <a href="calca.html">Calças</a>
+      <a href="masculino.html">Masculino</a>
+      <a href="tenis.html" aria-current="page">Tênis</a>
+      <a href="acessorios.html">Acessórios</a>
+      <a href="ofertas.html" class="menu-ofertas">Ofertas</a>
+    </nav>
+    <div class="icones">
+      <a href="#busca" class="btn-busca" aria-label="Buscar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </a>
+      <a href="#sacola" class="icone-sacola" aria-label="Sacola de compras">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 8h14l-1 12H6L5 8z"></path>
+          <path d="M9 8V6a3 3 0 016 0v2"></path>
+        </svg>
+        <span class="sacola-qtd" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Busca -->
+  <div class="busca container" id="busca" hidden>
+    <form role="search">
+      <label for="campo-busca" class="sr-only">Buscar produtos</label>
+      <input id="campo-busca" type="search" placeholder="Buscar produtos" autocomplete="off">
+      <button type="submit" class="btn btn-pequeno">Buscar</button>
+    </form>
+  </div>
+
+  <main>
+    <section class="secao container">
+      <nav class="trilha" aria-label="Você está em">
+        <a href="trabalho-final.html">Início</a> <span>/</span> <span aria-current="page">Tênis</span>
+      </nav>
+      <h1>Tênis</h1>
+      <p>Nike, Adidas, Puma, Lacoste e Jordan.</p>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Tênis Puma Caven BMW Motorsport Branco" data-preco="299.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-rosa">
+            <img src="img/tenis puma caven bmw motorsport branco.webp" alt="Tênis Puma Caven BMW Motorsport Branco" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Puma Caven BMW Motorsport Branco</h2>
+            <p class="preco">R$ 299,90</p>
+            <p class="parcela">ou 6x de R$ 49,98 sem juros</p>
+            <p class="produto-pix">R$ 284,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Puma Caven BMW Motorsport Preto" data-preco="299.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-verde">
+            <img src="img/puma-caven-bmw-preto.webp" alt="Tênis Puma Caven BMW Motorsport Preto" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Puma Caven BMW Motorsport Preto</h2>
+            <p class="preco">R$ 299,90</p>
+            <p class="parcela">ou 6x de R$ 49,98 sem juros</p>
+            <p class="produto-pix">R$ 284,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Puma Caven BMW Motorsport Preto/Azul" data-preco="319.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/puma ca pro bmw (preto).webp" alt="Tênis Puma Caven BMW Motorsport Preto/Azul" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Puma Caven BMW Motorsport Preto/Azul</h2>
+            <p class="preco">R$ 319,90</p>
+            <p class="parcela">ou 6x de R$ 53,32 sem juros</p>
+            <p class="produto-pix">R$ 303,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Slide Lacoste 2.0 Preto" data-preco="149.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/slide-lacoste-preto.webp" alt="Slide Lacoste 2.0 Preto" loading="lazy">
+          </div>
+          <div>
+            <h2>Slide Lacoste 2.0 Preto</h2>
+            <p class="preco">R$ 149,90</p>
+            <p class="parcela">ou 6x de R$ 24,98 sem juros</p>
+            <p class="produto-pix">R$ 142,41 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Lacoste L004 Preto" data-preco="329.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-rosa">
+            <img src="img/tenis lacoste l004 preto.jpeg" alt="Tênis Lacoste L004 Preto" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Lacoste L004 Preto</h2>
+            <p class="preco">R$ 329,90</p>
+            <p class="parcela">ou 6x de R$ 54,98 sem juros</p>
+            <p class="produto-pix">R$ 313,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Adidas Grand Court Base 2.0 Branco/Azul" data-preco="279.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-verde">
+            <img src="img/tenis adidas grand court base 2.0 branco-azul.webp" alt="Tênis Adidas Grand Court Base 2.0 Branco/Azul" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Adidas Grand Court Base 2.0 Branco/Azul</h2>
+            <p class="preco">R$ 279,90</p>
+            <p class="parcela">ou 6x de R$ 46,65 sem juros</p>
+            <p class="produto-pix">R$ 265,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Adidas Grand Court Base 3.0 Azul Bebê" data-preco="289.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/adidas-grand-court-3-azul-bebe.webp" alt="Tênis Adidas Grand Court Base 3.0 Azul Bebê" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Adidas Grand Court Base 3.0 Azul Bebê</h2>
+            <p class="preco">R$ 289,90</p>
+            <p class="parcela">ou 6x de R$ 48,32 sem juros</p>
+            <p class="produto-pix">R$ 275,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Borough Low Preto/Dourado" data-preco="289.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/nike-borough-low-preto-dourado.webp" alt="Tênis Nike Court Borough Low Preto/Dourado" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Borough Low Preto/Dourado</h2>
+            <p class="preco">R$ 289,90</p>
+            <p class="parcela">ou 6x de R$ 48,32 sem juros</p>
+            <p class="produto-pix">R$ 275,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Borough Low Infantil Preto/Verde" data-preco="219.90" data-tam="33 34 35 36">
+          <div class="produto-foto foto-rosa">
+            <img src="img/nike-borough-low-infantil-preto.webp" alt="Tênis Nike Court Borough Low Infantil Preto/Verde" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Borough Low Infantil Preto/Verde</h2>
+            <p class="preco">R$ 219,90</p>
+            <p class="parcela">ou 6x de R$ 36,65 sem juros</p>
+            <p class="produto-pix">R$ 208,91 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">33</button>
+              <button type="button" class="tam" aria-pressed="false">34</button>
+              <button type="button" class="tam" aria-pressed="false">35</button>
+              <button type="button" class="tam" aria-pressed="false">36</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Azul Bebê" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-verde">
+            <img src="img/nike-vision-alta-azul.webp" alt="Tênis Nike Court Vision Alta Azul Bebê" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Azul Bebê</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Branco/Cinza" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/nike-vision-alta-branco-cinza.webp" alt="Tênis Nike Court Vision Alta Branco/Cinza" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Branco/Cinza</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Branco/Marrom" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/nike-vision-alta-branco-marrom.webp" alt="Tênis Nike Court Vision Alta Branco/Marrom" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Branco/Marrom</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Preto/Branco" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-rosa">
+            <img src="img/nike-vision-alta-preto-branco.webp" alt="Tênis Nike Court Vision Alta Preto/Branco" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Preto/Branco</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Branco/Azul Claro" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-verde">
+            <img src="img/nike-vision-alta-branco-azul.webp" alt="Tênis Nike Court Vision Alta Branco/Azul Claro" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Branco/Azul Claro</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Low Preto/Branco" data-preco="299.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/nike-vision-low-preto-branco.webp" alt="Tênis Nike Court Vision Low Preto/Branco" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Low Preto/Branco</h2>
+            <p class="preco">R$ 299,90</p>
+            <p class="parcela">ou 6x de R$ 49,98 sem juros</p>
+            <p class="produto-pix">R$ 284,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Air Force 1 Low Azul Bebê/Branco" data-preco="399.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/nike-air-force-1-azul-bebe.webp" alt="Tênis Nike Air Force 1 Low Azul Bebê/Branco" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Air Force 1 Low Azul Bebê/Branco</h2>
+            <p class="preco">R$ 399,90</p>
+            <p class="parcela">ou 6x de R$ 66,65 sem juros</p>
+            <p class="produto-pix">R$ 379,90 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Air Jordan 1 Low Smoke Grey" data-preco="449.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-rosa">
+            <img src="img/air-jordan-1-low-smoke-grey.webp" alt="Tênis Air Jordan 1 Low Smoke Grey" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Air Jordan 1 Low Smoke Grey</h2>
+            <p class="preco">R$ 449,90</p>
+            <p class="parcela">ou 6x de R$ 74,98 sem juros</p>
+            <p class="produto-pix">R$ 427,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Branco" data-preco="349.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/tenis nike court vision alta branco.webp" alt="Tênis Nike Court Vision Alta Branco" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Vision Alta Branco</h2>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+        <article class="produto" data-nome="Tênis Nike Court Borough Low Gelo/Cinza" data-preco="289.90" data-tam="38 39 40 41 42 43">
+          <div class="produto-foto foto-azul">
+            <img src="img/tenis nike court borough low gelo_cinza.webp" alt="Tênis Nike Court Borough Low Gelo/Cinza" loading="lazy">
+          </div>
+          <div>
+            <h2>Tênis Nike Court Borough Low Gelo/Cinza</h2>
+            <p class="preco">R$ 289,90</p>
+            <p class="parcela">ou 6x de R$ 48,32 sem juros</p>
+            <p class="produto-pix">R$ 275,40 no Pix</p>
+            <div class="tamanhos" role="group" aria-label="Tamanho">
+              <button type="button" class="tam" aria-pressed="false">38</button>
+              <button type="button" class="tam" aria-pressed="false">39</button>
+              <button type="button" class="tam" aria-pressed="false">40</button>
+              <button type="button" class="tam" aria-pressed="false">41</button>
+              <button type="button" class="tam" aria-pressed="false">42</button>
+              <button type="button" class="tam" aria-pressed="false">43</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+  
+  </main>
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-colunas container">
+      <div class="rodape-marca">
+        <span class="logo logo-claro">GRJ Imports.</span>
+        <p>Moda atual, confortável e acessível para o seu dia a dia.</p>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Loja</strong>
+        <a href="novidades.html">Novidades</a>
+        <a href="calca.html">Calças</a>
+        <a href="masculino.html">Camisetas</a>
+        <a href="camiseta.html">Camisetas</a>
+        <a href="blusa-de-frio.html">Blusas</a>
+        <a href="conjuntos.html">Conjuntos</a>
+        <a href="tenis.html">Tênis</a>
+        <a href="acessorios.html">Acessórios</a>
+        <a href="ofertas.html">Ofertas</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Ajuda</strong>
+        <a href="trabalho-final.html#inicio">Sobre a GRJ Imports</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20sobre%20trocas%20e%20devolu%C3%A7%C3%B5es." target="_blank" rel="noopener">Trocas e devoluções</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale conosco</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Siga a gente</strong>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="rodape-info container">
+      <p><strong>Atendimento:</strong> segunda a sexta, 09h às 18h · sábado, 09h às 13h</p>
+      <p class="pagamentos"><strong>Pagamento:</strong> <span>Pix</span> <span>Cartão de crédito</span> <span>Boleto</span></p>
+    </div>
+    <div class="rodape-direitos container">
+      © 2026 GRJ Imports. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." class="whatsapp" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"></path>
+      <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2L9 8.5z" fill="#fff" stroke="none"></path>
+    </svg>
+  </a>
+
+  <!-- Scripts (cada arquivo cuida de uma função) -->
+  <script src="js/utilidades.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/busca.js" defer></script>
+  <script src="js/tamanhos.js" defer></script>
+  <script src="js/sacola.js" defer></script>
+  <script src="js/newsletter.js" defer></script>
+</body>
+</html>
