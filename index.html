@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRJ Imports | Tênis e moda masculina</title>
+  <meta name="description" content="GRJ Imports: tênis Nike, Adidas, Puma, Lacoste e Jordan, calças, camisetas e polos masculinas. Parcele em até 6x sem juros e ganhe 5% de desconto no Pix.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%9F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="home">
+
+  <!-- Barra de aviso -->
+  <div class="aviso">
+    5% de desconto no Pix · Parcele em até 6x sem juros · Frete grátis acima de R$ 299
+  </div>
+
+  <!-- Cabeçalho e menu -->
+  <header class="topo container">
+    <a href="trabalho-final.html" class="logo">GRJ Imports.</a>
+    <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <a href="novidades.html">Novidades</a>
+      <a href="calca.html">Calças</a>
+      <a href="masculino.html">Camisetas</a>
+      <a href="tenis.html">Tênis</a>
+      <a href="acessorios.html">Acessórios</a>
+      <a href="ofertas.html" class="menu-ofertas">Ofertas</a>
+    </nav>
+    <div class="icones">
+      <a href="#busca" class="btn-busca" aria-label="Buscar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </a>
+      <a href="#sacola" class="icone-sacola" aria-label="Sacola de compras">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 8h14l-1 12H6L5 8z"></path>
+          <path d="M9 8V6a3 3 0 016 0v2"></path>
+        </svg>
+        <span class="sacola-qtd" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Busca -->
+  <div class="busca container" id="busca" hidden>
+    <form role="search">
+      <label for="campo-busca" class="sr-only">Buscar produtos</label>
+      <input id="campo-busca" type="search" placeholder="Buscar produtos" autocomplete="off">
+      <button type="submit" class="btn btn-pequeno">Buscar</button>
+    </form>
+  </div>
+
+  <main>
+    <!-- Destaque principal -->
+    <section id="inicio" class="hero container">
+      <div class="hero-texto">
+        <span class="etiqueta">Coleção Primavera/Verão</span>
+        <h1>Tênis e moda masculina com o seu estilo.</h1>
+        <p>Nike, Adidas, Puma, Lacoste e Jordan, além de calças, polos e camisetas. Monte o look completo e pague em até 6x sem juros.</p>
+        <div class="botoes">
+          <a href="tenis.html" class="btn btn-principal">Ver tênis</a>
+          <a href="#categorias" class="btn btn-contorno">Explorar categorias</a>
+        </div>
+        <div class="hero-infos">
+          <span>Parcele em até 6x sem juros</span>
+          <span>Envio para todo o Brasil</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="img/air-jordan-1-low-smoke-grey.webp" alt="Tênis Air Jordan 1 Low Smoke Grey">
+        <div class="hero-card">
+          <strong>Air Jordan 1 Low</strong>
+          <span>R$ 449,90 · 6x sem juros</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marcas -->
+    <section class="secao-marcas container" aria-label="Marcas">
+      <a href="tenis.html" class="marca">Nike</a>
+      <a href="tenis.html" class="marca">Jordan</a>
+      <a href="tenis.html" class="marca">Adidas</a>
+      <a href="tenis.html" class="marca">Puma</a>
+      <a href="tenis.html" class="marca">Lacoste</a>
+    </section>
+
+    <!-- Categorias -->
+    <section id="categorias" class="secao container">
+      <div class="secao-titulo">
+        <h2>Compre por categoria</h2>
+        <a href="novidades.html" class="link-sublinhado">Ver tudo</a>
+      </div>
+      <div class="grade">
+        <a href="calca.html" class="categoria cat-jogador">
+          <strong>Calças</strong>
+          <span>Jeans e sarja para todo dia</span>
+        </a>
+        <a href="masculino.html" class="categoria cat-masculino">
+          <strong>Camisetas</strong>
+          <span>Polos, camisetas e muito mais</span>
+        </a>
+        <a href="tenis.html" class="categoria cat-tenis">
+          <strong>Tênis</strong>
+          <span>Nike, Adidas, Puma, Lacoste e Jordan</span>
+        </a>
+        <a href="acessorios.html" class="categoria cat-acessorios">
+          <strong>Acessórios</strong>
+          <span>Bolsas, cintos e bonés</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Novidades -->
+    <section id="novidades" class="secao container">
+      <div class="secao-titulo">
+        <h2>Novidades da semana</h2>
+        <a href="novidades.html" class="link-sublinhado">Ver todas as novidades</a>
+      </div>
+      <div class="grade grade-produtos">
+
+        <article class="produto" data-nome="Camiseta Puma BMW Motorsport Preta" data-preco="129.90">
+          <div class="produto-foto foto-rosa">
+            <span class="selo">Novo</span>
+            <img src="img/camiseta-puma-bmw-preta.webp" alt="Camiseta Puma BMW Motorsport Preta" loading="lazy">
+          </div>
+          <div>
+            <h3>Camiseta Puma BMW Motorsport Preta</h3>
+            <p class="produto-desc">Algodão com estampa Motorsport</p>
+            <p class="produto-preco"><span class="preco">R$ 129,90</span></p>
+            <p class="produto-pix">R$ 123,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 21,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Tênis Air Jordan 1 Low Smoke Grey" data-preco="449.90">
+          <div class="produto-foto foto-verde">
+            <span class="selo">Novo</span>
+            <img src="img/air-jordan-1-low-smoke-grey.webp" alt="Tênis Air Jordan 1 Low Smoke Grey" loading="lazy">
+          </div>
+          <div>
+            <h3>Tênis Air Jordan 1 Low Smoke Grey</h3>
+            <p class="produto-desc">Cano baixo, couro e visual clássico</p>
+            <p class="produto-preco"><span class="preco">R$ 449,90</span></p>
+            <p class="produto-pix">R$ 427,40 no Pix</p>
+            <p class="parcela">ou 6x de R$ 74,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Calça Jeans Skinny Azul Claro Destroyed" data-preco="189.90">
+          <div class="produto-foto foto-azul">
+            <span class="selo">Novo</span>
+            <img src="img/jeans-azul-claro-x.webp" alt="Calça Jeans Skinny Azul Claro Destroyed" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Jeans Skinny Azul Claro Destroyed</h3>
+            <p class="produto-desc">Lavagem clara com detalhes destroyed</p>
+            <p class="produto-preco"><span class="preco">R$ 189,90</span></p>
+            <p class="produto-pix">R$ 180,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 31,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Polo de Tricô Azul Bebê com Zíper" data-preco="119.90">
+          <div class="produto-foto foto-amarelo">
+            <span class="selo">Novo</span>
+            <img src="img/polo-trico-azul-bebe.webp" alt="Polo de Tricô Azul Bebê com Zíper" loading="lazy">
+          </div>
+          <div>
+            <h3>Polo de Tricô Azul Bebê com Zíper</h3>
+            <p class="produto-desc">Tricô macio para o dia a dia</p>
+            <p class="produto-preco"><span class="preco">R$ 119,90</span></p>
+            <p class="produto-pix">R$ 113,91 no Pix</p>
+            <p class="parcela">ou 6x de R$ 19,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vitrine Tênis -->
+    <section id="vitrine-tenis" class="secao container">
+      <div class="secao-titulo">
+        <h2>Tênis</h2>
+        <a href="tenis.html" class="link-sublinhado">Ver todos</a>
+      </div>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Tênis Puma Caven BMW Motorsport Branco" data-preco="299.90">
+          <div class="produto-foto foto-rosa">
+            <img src="img/tenis puma caven bmw motorsport branco.webp" alt="Tênis Puma Caven BMW Motorsport Branco" loading="lazy">
+          </div>
+          <div>
+            <h3>Tênis Puma Caven BMW Motorsport Branco</h3>
+            <p class="produto-preco"><span class="preco">R$ 299,90</span></p>
+            <p class="produto-pix">R$ 284,90 no Pix</p>
+            <p class="parcela">ou 6x de R$ 49,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Tênis Nike Court Vision Alta Azul Bebê" data-preco="349.90">
+          <div class="produto-foto foto-verde">
+            <img src="img/nike-vision-alta-azul.webp" alt="Tênis Nike Court Vision Alta Azul Bebê" loading="lazy">
+          </div>
+          <div>
+            <h3>Tênis Nike Court Vision Alta Azul Bebê</h3>
+            <p class="produto-preco"><span class="preco">R$ 349,90</span></p>
+            <p class="produto-pix">R$ 332,40 no Pix</p>
+            <p class="parcela">ou 6x de R$ 58,32 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Tênis Lacoste L004 Preto" data-preco="329.90">
+          <div class="produto-foto foto-azul">
+            <img src="img/tenis lacoste l004 preto.jpeg" alt="Tênis Lacoste L004 Preto" loading="lazy">
+          </div>
+          <div>
+            <h3>Tênis Lacoste L004 Preto</h3>
+            <p class="produto-preco"><span class="preco">R$ 329,90</span></p>
+            <p class="produto-pix">R$ 313,40 no Pix</p>
+            <p class="parcela">ou 6x de R$ 54,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Tênis Air Jordan 1 Low Smoke Grey" data-preco="449.90">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/air-jordan-1-low-smoke-grey.webp" alt="Tênis Air Jordan 1 Low Smoke Grey" loading="lazy">
+          </div>
+          <div>
+            <h3>Tênis Air Jordan 1 Low Smoke Grey</h3>
+            <p class="produto-preco"><span class="preco">R$ 449,90</span></p>
+            <p class="produto-pix">R$ 427,40 no Pix</p>
+            <p class="parcela">ou 6x de R$ 74,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vitrine Calças -->
+    <section id="vitrine-calcas" class="secao container">
+      <div class="secao-titulo">
+        <h2>Calças</h2>
+        <a href="calca.html" class="link-sublinhado">Ver todos</a>
+      </div>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Calça Jeans Skinny Azul Claro Destroyed" data-preco="189.90">
+          <div class="produto-foto foto-rosa">
+            <img src="img/jeans-azul-claro-x.webp" alt="Calça Jeans Skinny Azul Claro Destroyed" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Jeans Skinny Azul Claro Destroyed</h3>
+            <p class="produto-preco"><span class="preco">R$ 189,90</span></p>
+            <p class="produto-pix">R$ 180,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 31,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Calça Sarja City Cinza" data-preco="149.90">
+          <div class="produto-foto foto-verde">
+            <img src="img/sarja-city-cinza.webp" alt="Calça Sarja City Cinza" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Sarja City Cinza</h3>
+            <p class="produto-preco"><span class="preco">R$ 149,90</span></p>
+            <p class="produto-pix">R$ 142,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 24,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Calça Sarja City Preta" data-preco="149.90">
+          <div class="produto-foto foto-azul">
+            <img src="img/sarja-city-preta.webp" alt="Calça Sarja City Preta" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Sarja City Preta</h3>
+            <p class="produto-preco"><span class="preco">R$ 149,90</span></p>
+            <p class="produto-pix">R$ 142,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 24,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Calça Jeans Skinny Preta" data-preco="159.90">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/jeans-preto-skinny.webp" alt="Calça Jeans Skinny Preta" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Jeans Skinny Preta</h3>
+            <p class="produto-preco"><span class="preco">R$ 159,90</span></p>
+            <p class="produto-pix">R$ 151,91 no Pix</p>
+            <p class="parcela">ou 6x de R$ 26,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vitrine Masculino -->
+    <section id="vitrine-masculino" class="secao container">
+      <div class="secao-titulo">
+        <h2>Masculino</h2>
+        <a href="masculino.html" class="link-sublinhado">Ver todos</a>
+      </div>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Polo de Tricô Azul Bebê com Zíper" data-preco="119.90">
+          <div class="produto-foto foto-rosa">
+            <img src="img/polo-trico-azul-bebe.webp" alt="Polo de Tricô Azul Bebê com Zíper" loading="lazy">
+          </div>
+          <div>
+            <h3>Polo de Tricô Azul Bebê com Zíper</h3>
+            <p class="produto-preco"><span class="preco">R$ 119,90</span></p>
+            <p class="produto-pix">R$ 113,91 no Pix</p>
+            <p class="parcela">ou 6x de R$ 19,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Polo de Tricô Preta com Frisos" data-preco="119.90">
+          <div class="produto-foto foto-verde">
+            <img src="img/polo-trico-preta.webp" alt="Polo de Tricô Preta com Frisos" loading="lazy">
+          </div>
+          <div>
+            <h3>Polo de Tricô Preta com Frisos</h3>
+            <p class="produto-preco"><span class="preco">R$ 119,90</span></p>
+            <p class="produto-pix">R$ 113,91 no Pix</p>
+            <p class="parcela">ou 6x de R$ 19,98 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Camiseta Puma BMW Motorsport Preta" data-preco="129.90">
+          <div class="produto-foto foto-azul">
+            <img src="img/camiseta-puma-bmw-preta.webp" alt="Camiseta Puma BMW Motorsport Preta" loading="lazy">
+          </div>
+          <div>
+            <h3>Camiseta Puma BMW Motorsport Preta</h3>
+            <p class="produto-preco"><span class="preco">R$ 129,90</span></p>
+            <p class="produto-pix">R$ 123,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 21,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Calça Jeans Skinny Cinza Claro Destroyed" data-preco="189.90">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/jeans-cinza-claro-destroyed.webp" alt="Calça Jeans Skinny Cinza Claro Destroyed" loading="lazy">
+          </div>
+          <div>
+            <h3>Calça Jeans Skinny Cinza Claro Destroyed</h3>
+            <p class="produto-preco"><span class="preco">R$ 189,90</span></p>
+            <p class="produto-pix">R$ 180,41 no Pix</p>
+            <p class="parcela">ou 6x de R$ 31,65 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vitrine Acessórios -->
+    <section id="vitrine-acessorios" class="secao container">
+      <div class="secao-titulo">
+        <h2>Acessórios</h2>
+        <a href="acessorios.html" class="link-sublinhado">Ver todos</a>
+      </div>
+      <div class="grade grade-produtos">
+        <article class="produto" data-nome="Bolsa Messenger Tote" data-preco="450.00">
+          <div class="produto-foto foto-rosa">
+            <img src="img/Bolsa Messenger Tote.webp" alt="Bolsa Messenger Tote" loading="lazy">
+          </div>
+          <div>
+            <h3>Bolsa Messenger Tote</h3>
+            <p class="produto-preco"><span class="preco">R$ 450,00</span></p>
+            <p class="produto-pix">R$ 427,50 no Pix</p>
+            <p class="parcela">ou 6x de R$ 75,00 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Cinto Louis Vuitton" data-preco="100.00">
+          <div class="produto-foto foto-verde">
+            <img src="img/cinto-louis-vuitton.jpeg" alt="Cinto Louis Vuitton xadrez preto com fivela prata" loading="lazy">
+          </div>
+          <div>
+            <h3>Cinto Louis Vuitton</h3>
+            <p class="produto-preco"><span class="preco">R$ 100,00</span></p>
+            <p class="produto-pix">R$ 95,00 no Pix</p>
+            <p class="parcela">ou 4x de R$ 25,00 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Boné Puma x BMW &quot;Plaquinha&quot; 2026 Preto" data-preco="200.00">
+          <div class="produto-foto foto-azul">
+            <img src="img/bone-puma-bmw.jpeg" alt="Boné Puma x BMW &quot;Plaquinha&quot; 2026 Preto" loading="lazy">
+          </div>
+          <div>
+            <h3>Boné Puma x BMW &quot;Plaquinha&quot; 2026 Preto</h3>
+            <p class="produto-preco"><span class="preco">R$ 200,00</span></p>
+            <p class="produto-pix">R$ 190,00 no Pix</p>
+            <p class="parcela">ou 6x de R$ 33,33 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+
+        <article class="produto" data-nome="Óculos de Sol Prada A51S ZVN30C" data-preco="1340.00">
+          <div class="produto-foto foto-amarelo">
+            <img src="img/oculos-prada.jpeg" alt="Óculos de Sol Prada A51S ZVN30C" loading="lazy">
+          </div>
+          <div>
+            <h3>Óculos de Sol Prada A51S ZVN30C</h3>
+            <p class="produto-preco"><span class="preco">R$ 1.340,00</span></p>
+            <p class="produto-pix">R$ 1.273,00 no Pix</p>
+            <p class="parcela">ou 6x de R$ 223,33 sem juros</p>
+          </div>
+          <button type="button" class="btn btn-pequeno" data-add>Adicionar à sacola</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Banner de ofertas -->
+    <section id="ofertas" class="container secao-banner">
+      <div class="banner">
+        <div class="banner-texto">
+          <span class="banner-etiqueta">Ofertas de fim de ano</span>
+          <h2>Tênis e roupas com preço reduzido.</h2>
+          <p>Aproveite preços reduzidos por tempo limitado e garanta seus favoritos antes que o estoque acabe.</p>
+        </div>
+        <a href="ofertas.html" class="btn btn-claro">Aproveitar ofertas</a>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="container secao-beneficios">
+      <div class="beneficios">
+
+        <div class="beneficio">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#008cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg>
+          <h3>Entrega para todo o Brasil</h3>
+          <p>Frete grátis acima de R$ 299 e rastreio do pedido.</p>
+        </div>
+
+        <div class="beneficio">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#008cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0113.5-5.8L20 8.5"></path><path d="M20 4v4.5h-4.5"></path><path d="M20 12a8 8 0 01-13.5 5.8L4 15.5"></path><path d="M4 20v-4.5h4.5"></path></svg>
+          <h3>Troca fácil</h3>
+          <p>Não serviu? Troque em até 30 dias, sem burocracia.</p>
+        </div>
+
+        <div class="beneficio">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#008cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M3 10h18"></path><path d="M7 15h3"></path></svg>
+          <h3>Parcele em até 6x</h3>
+          <p>Sem juros no cartão de crédito e 5% off pagando no Pix.</p>
+        </div>
+
+        <div class="beneficio">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#008cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          <h3>Atendimento no WhatsApp</h3>
+          <p>Tire dúvidas sobre tamanho e pedido de segunda a sábado.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="container secao-newsletter">
+      <div class="newsletter">
+        <div class="newsletter-texto">
+          <h2>Receba novidades e ofertas.</h2>
+          <p>Cadastre seu e-mail e fique por dentro dos lançamentos e promoções.</p>
+        </div>
+        <form class="newsletter-form">
+          <label for="email" class="sr-only">Seu e-mail</label>
+          <input id="email" type="email" placeholder="Seu melhor e-mail" required>
+          <button type="submit">Quero receber</button>
+        </form>
+      </div>
+    </section>
+
+  
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-colunas container">
+      <div class="rodape-marca">
+        <span class="logo logo-claro">GRJ Imports.</span>
+        <p>Moda atual, confortável e acessível para o seu dia a dia.</p>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Loja</strong>
+        <a href="novidades.html">Novidades</a>
+        <a href="calca.html">Calças</a>
+        <a href="masculino.html">Masculino</a>
+        <a href="camiseta.html">Camisetas</a>
+        <a href="blusa-de-frio.html">Blusas</a>
+        <a href="conjuntos.html">Conjuntos</a>
+        <a href="tenis.html">Tênis</a>
+        <a href="acessorios.html">Acessórios</a>
+        <a href="ofertas.html">Ofertas</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Ajuda</strong>
+        <a href="trabalho-final.html#inicio">Sobre a GRJ Imports</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20sobre%20trocas%20e%20devolu%C3%A7%C3%B5es." target="_blank" rel="noopener">Trocas e devoluções</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale conosco</a>
+      </div>
+      <div class="rodape-coluna">
+        <strong>Siga a gente</strong>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="rodape-info container">
+      <p><strong>Atendimento:</strong> segunda a sexta, 09h às 18h · sábado, 09h às 13h</p>
+      <p class="pagamentos"><strong>Pagamento:</strong> <span>Pix</span> <span>Cartão de crédito</span> <span>Boleto</span></p>
+    </div>
+    <div class="rodape-direitos container">
+      © 2026 GRJ Imports. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GRJ%20Imports." class="whatsapp" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"></path>
+      <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2L9 8.5z" fill="#fff" stroke="none"></path>
+    </svg>
+  </a>
+
+  <!-- Scripts (cada arquivo cuida de uma função) -->
+  <script src="js/utilidades.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/busca.js" defer></script>
+  <script src="js/tamanhos.js" defer></script>
+  <script src="js/sacola.js" defer></script>
+  <script src="js/newsletter.js" defer></script>
+</body>
+</html>
